@@ -120,3 +120,53 @@ footer {
         padding: 25px 15px;
     }
 }
+/* DARK MODE BUTTON */
+
+#themeToggle {
+    margin-top: 18px;
+        background: #ffffff;
+            color: #172554;
+                border: 1px solid #cbd5e1;
+                    padding: 10px 18px;
+                        border-radius: 25px;
+                            font-weight: bold;
+                            }
+
+                            /* DARK MODE THEME */
+
+                            body.dark-mode {
+                                background: #0f172a;
+                                    color: #e2e8f0;
+                                    }
+
+                                    body.dark-mode .welcome h2 {
+                                        color: #f8fafc;
+                                        }
+
+                                        body.dark-mode .welcome p {
+                                            color: #cbd5e1;
+                                            }
+
+                                            body.dark-mode .feature-card {
+                                                background: #1e293b;
+                                                    color: #e2e8f0;
+                                                    }
+
+                                                    body.dark-mode .feature-card h3 {
+                                                        color: #f8fafc;
+                                                        }
+
+                                                        body.dark-mode .feature-card p {
+                                                            color: #cbd5e1;
+                                                            }
+
+                                                            body.dark-mode footer {
+                                                                color: #cbd5e1;
+                                                                }
+
+                                                                body.dark-mode #themeToggle {
+                                                                    background: #facc15;
+                                                                        color: #172554;
+                                                                            border: none;
+                                                                            }
+                                                                            
