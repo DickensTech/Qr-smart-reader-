@@ -170,83 +170,84 @@ body.dark-mode #themeToggle {
     border: none;
 }
 
+
 /* QR GENERATOR SECTION */
 
 .generator-section {
     background: white;
-        max-width: 600px;
-            margin: 35px auto;
-                padding: 30px 20px;
-                    border-radius: 14px;
-                        text-align: center;
-                            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
-                            }
+    max-width: 600px;
+    margin: 35px auto;
+    padding: 30px 20px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
 
-                            .generator-section h2 {
-                                color: #172554;
-                                    margin-bottom: 10px;
-                                    }
+.generator-section h2 {
+    color: #172554;
+    margin-bottom: 10px;
+}
 
-                                    .generator-section p {
-                                        color: #64748b;
-                                            margin-bottom: 20px;
-                                            }
+.generator-section p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
 
-                                            .generator-section textarea {
-                                                width: 100%;
-                                                    padding: 15px;
-                                                        border: 1px solid #cbd5e1;
-                                                            border-radius: 8px;
-                                                                font-size: 16px;
-                                                                    font-family: Arial, sans-serif;
-                                                                        resize: vertical;
-                                                                            margin-bottom: 15px;
-                                                                            }
+.generator-section textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    resize: vertical;
+    margin-bottom: 15px;
+}
 
-                                                                            .generator-section button {
-                                                                                margin: 8px 4px;
-                                                                                }
+.generator-section button {
+    margin: 8px 4px;
+}
 
-                                                                                #qrResult {
-                                                                                    margin: 25px auto;
-                                                                                        display: flex;
-                                                                                            justify-content: center;
-                                                                                                align-items: center;
-                                                                                                    min-height: 0;
-                                                                                                    }
+#qrResult {
+    margin: 25px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 0;
+}
 
-                                                                                                    #qrResult canvas,
-                                                                                                    #qrResult img {
-                                                                                                        max-width: 100%;
-                                                                                                            height: auto;
-                                                                                                            }
+#qrResult canvas,
+#qrResult img {
+    max-width: 100%;
+    height: auto;
+}
 
-                                                                                                            #downloadBtn[hidden] {
-                                                                                                                display: none;
-                                                                                                                }
+#downloadBtn[hidden] {
+    display: none;
+}
 
-                                                                                                                /* DARK MODE SUPPORT */
+/* DARK MODE SUPPORT */
 
-                                                                                                                body.dark-mode .generator-section {
-                                                                                                                    background: #1e293b;
-                                                                                                                        color: #e2e8f0;
-                                                                                                                        }
+body.dark-mode .generator-section {
+    background: #1e293b;
+    color: #e2e8f0;
+}
 
-                                                                                                                        body.dark-mode .generator-section h2 {
-                                                                                                                            color: #f8fafc;
-                                                                                                                            }
+body.dark-mode .generator-section h2 {
+    color: #f8fafc;
+}
 
-                                                                                                                            body.dark-mode .generator-section p {
-                                                                                                                                color: #cbd5e1;
-                                                                                                                                }
+body.dark-mode .generator-section p {
+    color: #cbd5e1;
+}
 
-                                                                                                                                body.dark-mode .generator-section textarea {
-                                                                                                                                    background: #0f172a;
-                                                                                                                                        color: white;
-                                                                                                                                            border-color: #475569;
-                                                                                                                                            }
+body.dark-mode .generator-section textarea {
+    background: #0f172a;
+    color: white;
+    border-color: #475569;
+}
 
-                                                                                                                                            body.dark-mode .generator-section textarea::placeholder {
-                                                                                                                                                color: #94a3b8;
-                                                                                                                                                }
+body.dark-mode .generator-section textarea::placeholder {
+    color: #94a3b8;
+}
                                                                                                                                                 
