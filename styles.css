@@ -250,4 +250,77 @@ body.dark-mode .generator-section textarea {
 body.dark-mode .generator-section textarea::placeholder {
     color: #94a3b8;
 }
-                                                                                                                                                
+                                     
+/* QR SCANNER SECTION */
+
+.scanner-section {
+    background: white;
+    max-width: 600px;
+    margin: 35px auto;
+    padding: 30px 20px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.scanner-section h2 {
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.scanner-section p {
+    color: #64748b;
+    margin: 15px 0;
+}
+
+#reader {
+    width: 100%;
+    max-width: 450px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+
+#scanResult {
+    background: #f1f5f9;
+    padding: 18px;
+    margin: 20px 0;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+#scanResult h3 {
+    color: #172554;
+}
+
+.scanner-section button {
+    margin: 8px 4px;
+}
+
+#scannerSection[hidden],
+#scanResult[hidden],
+#stopScanBtn[hidden],
+#openLinkBtn[hidden] {
+    display: none !important;
+}
+
+/* SCANNER DARK MODE */
+
+body.dark-mode .scanner-section {
+    background: #1e293b;
+    color: #e2e8f0;
+}
+
+body.dark-mode .scanner-section h2,
+body.dark-mode #scanResult h3 {
+    color: #f8fafc;
+}
+
+body.dark-mode .scanner-section p {
+    color: #cbd5e1;
+}
+
+body.dark-mode #scanResult {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+                                                                                                           
