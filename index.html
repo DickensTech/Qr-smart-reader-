@@ -28,24 +28,25 @@
 
         <section class="features">
 
-            <div class="feature-card">
-                <h3>QR Code Scanner</h3>
-                <p>Scan QR codes using your camera.</p>
-                <button>Start Scanning</button>
-            </div>
+           <div class="feature-card">
+              <h3>QR Code Scanner</h3>
+              <p>Scan QR codes using your camera.</p>
+               <button id="startScanBtn">Start Scanning</button>
+           </div>
 
-            <div class="feature-card">
-                <h3>QR Code Generator</h3>
-                <p>Create your own QR codes.</p>
-                <button>Generate QR</button>
-            </div>
+           <div class="feature-card">
+             <h3>QR Code Generator</h3>
+             <p>Create your own QR codes.</p>
+             <button id="homeGenerateBtn">Generate QR</button>
+          </div>
 
-        </section>
+      </section>
+
+        
         
 <!-- QR CODE GENERATOR -->
 
-<section class="generator-section">
-
+<section class="generator-section" id="generatorSection">
     <h2>QR Code Generator</h2>
 
     <p>Enter text or a website URL below.</p>
@@ -69,6 +70,36 @@
     <p id="qrMessage" aria-live="polite"></p>
 
 </section>
+        <!-- QR CODE SCANNER -->
+
+<section class="scanner-section" id="scannerSection" hidden>
+
+    <h2>QR Code Scanner</h2>
+
+    <p>Position a QR code in front of your camera.</p>
+
+    <div id="reader"></div>
+
+    <p id="scanMessage" aria-live="polite">
+        Camera is not running.
+    </p>
+
+    <div id="scanResult" hidden>
+        <h3>Scan Result</h3>
+
+        <p id="scannedText"></p>
+
+        <button id="openLinkBtn" hidden>
+            Open Link
+        </button>
+    </div>
+
+    <button id="stopScanBtn" hidden>
+        Stop Camera
+    </button>
+
+</section>
+        
 
     </main>
 
@@ -77,6 +108,8 @@
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+
+    <script src="https://unpkg.com/html5-qrcode"></script>
 
     <script src="script.js"></script>
 </body>
